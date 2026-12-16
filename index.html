@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai Adda - Tea Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>☕ Chai Adda</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+        <a href="#bill-payment">Bill Payment</a>
+    </nav>
+</header>
+<section class="hero" id="home">
+    <h2>Welcome to Chai Adda</h2>
+    <p>Every Cup Has a Story!</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+    <section id="home" class="home">
+
+    <section id="home">
+    <img src="images/chai-poster.png" alt="Chai Adda"
+         style="width:100%; height:auto;">
+</section>
+
+<section class="poster">
+    <img src="chai-poster.png" alt="Welcome to Chai Adda">
+</section>
+
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Welcome to Chai Adda! Enjoy delicious tea,
+    coffee and tasty snacks with your friends.</p>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>ç
+
+    <div class="menu-container">
+        <div class="item">
+            <h3>Masala Chai</h3>
+            <p>₹20</p>
+            <button onclick="addToCart('Masala Chai',20)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="item">
+            <h3>Ginger Tea</h3>
+            <p>₹25</p>
+            <button onclick="addToCart('Ginger Tea',25)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="item">
+            <h3>Cold Coffee</h3>
+            <p>₹50</p>
+            <button onclick="addToCart('Cold Coffee',50)">
+                Add to Cart
+            </button>
+        </div>
+        <div class="item">
+            <h3>Samoosa</h3>
+            <p>₹20</p>
+            <button onclick="addToCart('Samoosa',20)">
+                Add to Cart
+            </button>
+        </div>
+        </div>
+        </section>
+        
+<section id="bill-payment" class="bill-section">
+
+    <h2>☕ Chai Adda - Bill Payment</h2>
+    <p>Check your order and pay your bill</p>
+
+    <div class="bill-container">
+
+        <h3>Your Order Summary</h3>
+
+        <div id="bill-items">
+            <!-- Selected menu items appear here -->
+        </div>
+
+        <hr>
+
+        <h3>Total Amount: ₹<span id="bill-total">0</span></h3>
+
+        <label>Customer Name</label>
+        <input type="text" id="customer-name"
+               placeholder="Enter your name">
+
+        <label>Mobile Number</label>
+        <input type="tel" id="customer-mobile"
+               placeholder="Enter mobile number">
+
+        <label>Payment Method</label>
+        <select id="payment-method">
+            <option value="">Select Payment</option>
+            <option value="UPI">UPI</option>
+            <option value="Cash">Cash at Counter</option>
+        </select>
+
+        <button onclick="generateBill()">Place Order</button>
+
+        <div id="bill-message"></div>
+
+    </div>
+
+</section>
+
+<!-- QR Scanner Section -->
+<div class="scanner-section">
+
+    <h3>📷 Scan QR Code</h3>
+    <p>Scan a QR code using your mobile camera</p>
+
+    <div id="reader"></div>
+
+    <button type="button" id="startScanner">
+        Start QR Scanner
+    </button>
+
+    <button type="button" id="stopScanner">
+        Stop Scanner
+    </button>
+
+    <p id="scan-result"></p>
+
+</div>
+
+
+        
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: nikhilapujari24@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Chai Adda. All Rights Reserved.</p>
+</footer>
+
+
+<!-- JavaScript Files -->
+ <script src="https://unpkg.com/html5-qrcode"></script>
+<script src="script.js"></script>
+<script src="bill.js"></script>
+
+</body>
+</html>
+

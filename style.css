@@ -1,0 +1,436 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ed;
+    color: #3e2415;
+}
+
+header {
+    background: #4b2818;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #6b3921, #b97842);
+    color: white;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.btn, button {
+    background: #e6a64b;
+    color: #301b10;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 25px;
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.item {
+    background: white;
+    padding: 30px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.item p {
+    margin: 15px;
+    font-size: 20px;
+}
+
+.item button {
+    margin-top: 10px;
+}
+
+button:hover, .btn:hover {
+    background: #c9822c;
+}
+
+footer {
+    background: #4b2818;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.item {
+    background: white;
+    padding: 25px;
+    width: 200px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px #0002;
+}
+
+.item h3 {
+    color: #6b3921;
+}
+
+.item p {
+    margin: 15px;
+    font-size: 20px;
+}
+
+.item button {
+    background: #a65e2e;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.poster {
+    width: 90%;
+    max-width: 1000px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+/* Your existing CSS */
+
+body {
+    margin: 0;
+}
+
+nav {
+    background: brown;
+}
+
+/* Your existing menu CSS */
+/* Your existing about CSS */
+
+
+/* =================================
+   BILL PAYMENT SECTION CSS
+================================= */
+
+.bill-section {
+    padding: 60px 20px;
+    background: #fff8ed;
+    text-align: center;
+}
+
+.bill-section h2 {
+    color: #432818;
+    margin-bottom: 15px;
+}
+
+.bill-container {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.bill-container h3 {
+    margin: 15px 0;
+    color: #432818;
+}
+
+.bill-container label {
+    display: block;
+    margin-top: 15px;
+}
+
+.bill-container input,
+.bill-container select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.bill-container button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: #432818;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.bill-container button:hover {
+    background: #754421;
+}
+
+#bill-message {
+    margin-top: 15px;
+    color: green;
+    text-align: center;
+}
+.home-poster {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Light theme for Chai Adda */
+
+body {
+    background-color: #FFF8ED;
+    color: #493323;
+}
+
+/* Navigation */
+nav {
+    background-color: #F5E6CC;
+}
+
+nav a {
+    color: #493323;
+}
+
+/* Home section */
+#home {
+    background-color: #FFF8ED;
+}
+
+/* About section */
+#about {
+    background-color: #FFFFFF;
+}
+
+/* Menu section */
+#menu {
+    background-color: #FFF8ED;
+}
+
+/* Bill payment */
+.bill-section {
+    background-color: #F5E6CC;
+}
+
+.bill-container {
+    background-color: #FFFFFF;
+}
+
+/* Buttons */
+button {
+    background-color: #DDA15E;
+    color: #FFFFFF;
+}
+
+button:hover {
+    background-color: #BC8245;
+}
+
+/* CHAI ADDA - NEW COLOR THEME */
+
+body {
+    background-color: #F3E8D5;
+    color: #29231F;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #6F4E37;
+}
+
+nav a {
+    color: #FFFFFF !important;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FFD89B !important;
+}
+
+/* Home section */
+#home {
+    background-color: #F3E8D5;
+    color: #29231F;
+}
+
+/* About section */
+#about {
+    background-color: #E8D5BD;
+    color: #29231F;
+}
+
+/* Menu section */
+#menu {
+    background-color: #F3E8D5;
+    color: #29231F;
+}
+
+/* Contact section */
+#contact {
+    background-color: #E8D5BD;
+    color: #29231F;
+}
+
+/* Bill payment */
+.bill-section {
+    background-color: #F3E8D5;
+    color: #29231F;
+}
+
+.bill-container {
+    background-color: #FFFFFF;
+    color: #29231F;
+}
+
+/* Headings and paragraphs */
+h1, h2, h3, p, label {
+    color: #29231F;
+}
+
+/* Buttons */
+button {
+    background-color: #B7793F;
+    color: #FFFFFF;
+}
+
+button:hover {
+    background-color: #6F4E37;
+}
+/*Hide chai Adda title in header*/
+header h1{
+    display:none;
+}
+/*hide broken Chai Adda image*/
+img[alt="Chai Adda"]{
+    display:none;
+}
+/* Change Home heading to white*/
+#home h1{
+    color:white!important;
+}
+#home p{
+    color:white!important;
+}
+
+.scanner-section {
+    background: #ffffff;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.scanner-section h3 {
+    color: #493323;
+    margin-bottom: 10px;
+}
+
+#reader {
+    width: 100%;
+    max-width: 350px;
+    margin: 20px auto;
+}
+
+.scanner-section button {
+    background: #B7793F;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#scan-result {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.poster {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+}
+
+.poster img {
+    width: 100%;
+    max-width: 1100px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.price {
+    color: #3e2723 !important;
+    font-weight: bold;
+}
+
+.item p {
+    color: #3e2723 !important;
+    font-size: 20px;
+    font-weight: bold;
+    visibility: visible;
+    opacity: 1;
+}
