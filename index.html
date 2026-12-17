@@ -76,81 +76,41 @@
             </button>
         </div>
         </div>
-        </section>
-        
+        </section> 
 <section id="bill-payment" class="bill-section">
-
     <h2>☕ Chai Adda - Bill Payment</h2>
     <p>Check your order and pay your bill</p>
-
     <div class="bill-container">
-
         <h3>Your Order Summary</h3>
-
         <div id="bill-items">
             <!-- Selected menu items appear here -->
         </div>
-
         <hr>
-
         <h3>Total Amount: ₹<span id="bill-total">0</span></h3>
-
         <label>Customer Name</label>
         <input type="text" id="customer-name"
                placeholder="Enter your name">
-
         <label>Mobile Number</label>
         <input type="tel" id="customer-mobile"
                placeholder="Enter mobile number">
-
         <label>Payment Method</label>
         <select id="payment-method">
             <option value="">Select Payment</option>
             <option value="UPI">UPI</option>
             <option value="Cash">Cash at Counter</option>
         </select>
-
         <button onclick="generateBill()">Place Order</button>
-
         <div id="bill-message"></div>
-
     </div>
-
 </section>
-
-<!-- QR Scanner Section -->
-<div class="scanner-section">
-
-    <h3>📷 Scan QR Code</h3>
-    <p>Scan a QR code using your mobile camera</p>
-
-    <div id="reader"></div>
-
-    <button type="button" id="startScanner">
-        Start QR Scanner
-    </button>
-
-    <button type="button" id="stopScanner">
-        Stop Scanner
-    </button>
-
-    <p id="scan-result"></p>
-
-</div>
-
-
-        
 
 <section id="contact">
     <h2>Contact Us</h2>
     <p>Email: nikhilapujari24@gmail.com</p>
 </section>
-
 <footer>
     <p>© 2026 Chai Adda. All Rights Reserved.</p>
 </footer>
-
-
 <!-- JavaScript Files -->
  <script src="https://unpkg.com/html5-qrcode"></script>
 <script src="script.js"></script>

@@ -120,7 +120,8 @@ footer {
 }
 
 .item {
-    background: white;
+    background:#FFF3EO;
+    COLOR:#4E342E;
     padding: 25px;
     width: 200px;
     border-radius: 12px;
@@ -129,17 +130,25 @@ footer {
 }
 
 .item h3 {
-    color: #6b3921;
+    color:#6b3921;
 }
 
 .item p {
-    margin: 15px;
-    font-size: 20px;
+    background-color:#FFE0B2;
+    color:#5B2C06 !important;
+    font-size: 22px;
+    font-weight:bold;
+    padding:10px 20px;
+    border-radius:25px;
+    display:inline-block;
+    margin:12px 0;
+    min-width:90px;
+    text-align:center;
 }
 
 .item button {
-    background: #a65e2e;
-    color: white;
+    background: #A65E2E;;
+    color:white !important;
     border: none;
     padding: 10px 15px;
     border-radius: 5px;
@@ -371,44 +380,6 @@ img[alt="Chai Adda"]{
 #home p{
     color:white!important;
 }
-
-.scanner-section {
-    background: #ffffff;
-    padding: 25px;
-    margin-top: 25px;
-    border-radius: 12px;
-    text-align: center;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
-}
-
-.scanner-section h3 {
-    color: #493323;
-    margin-bottom: 10px;
-}
-
-#reader {
-    width: 100%;
-    max-width: 350px;
-    margin: 20px auto;
-}
-
-.scanner-section button {
-    background: #B7793F;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 6px;
-    margin: 5px;
-    cursor: pointer;
-}
-
-#scan-result {
-    margin-top: 15px;
-    color: green;
-    font-weight: bold;
-    overflow-wrap: anywhere;
-}
-
 .poster {
     width: 100%;
     text-align: center;
@@ -423,14 +394,7 @@ img[alt="Chai Adda"]{
 }
 
 .price {
-    color: #3e2723 !important;
+    color:#233e27 !important;
     font-weight: bold;
 }
 
-.item p {
-    color: #3e2723 !important;
-    font-size: 20px;
-    font-weight: bold;
-    visibility: visible;
-    opacity: 1;
-}
